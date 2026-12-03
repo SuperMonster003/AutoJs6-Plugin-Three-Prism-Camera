@@ -47,7 +47,7 @@ events.on('exit', () => session.close());
 - الإطار الذي يصل إلى رد نداء `analyze` صالح فقط أثناء تنفيذ رد النداء; لاستخدامه بعد ذلك استدع `img.clone()` للحصول على نسخة, ثم `recycle()` عند الانتهاء.
 - لا يمكن استدعاء `camera.capture` على خيط الواجهة; استخدم `camera.captureAsync` في ردود نداء الواجهة في سكربتات ui.
 - تستخدم سكربتات Node.js الدوال نفسها عبر `require('autojs6:camera')` وتعيد Promise; ولا يمكن عرض المعاينة في Node.js و Bun.
-- الاستخدام الكامل ورموز الأخطاء في [وثائق AutoJs6 > Camera](https://docs.autojs6.com/#/camera).
+- الاستخدام الكامل ورموز الأخطاء في [وثائق AutoJs6 > Camera](https://supermonster003.github.io/AutoJs6-Documentation/#/camera).
 
 ### المتطلبات
 

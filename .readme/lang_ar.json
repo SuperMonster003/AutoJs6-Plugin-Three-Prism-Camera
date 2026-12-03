@@ -46,7 +46,7 @@
     "تتطلب وحدة السكربت `camera` الإصدار {{ required_host_version_name }} من AutoJs6 (الإصدار الداخلي {{ required_host_version_code }}) أو أحدث; لا تحتوي الإصدارات الأقدم على هذه الوحدة, لكن شاشة عدسة التصوير في الإضافة تفتح من المشغل.",
     "تقيد بعض أنظمة الشركات المصنعة (مثل ColorOS) استخدام الكاميرا للتطبيقات في الخلفية بشكل إضافي; يسجل الملحق F من خارطة الطريق النتائج لكل جهاز."
   ],
-  "p_script_api_intro": "تستخدم السكربتات هذه الميزات عبر الوحدة العامة `camera` (ومتاحة أيضا باسم `$camera`); المرجع الكامل في [وثائق AutoJs6 > Camera](https://docs.autojs6.com/#/camera)",
+  "p_script_api_intro": "تستخدم السكربتات هذه الميزات عبر الوحدة العامة `camera` (ومتاحة أيضا باسم `$camera`); المرجع الكامل في [وثائق AutoJs6 > Camera](https://supermonster003.github.io/AutoJs6-Documentation/#/camera)",
   "api_points": [
     "يفتح `camera.capture(options)` الكاميرا ويلتقط ويغلق في خطوة واحدة; ويفتح `camera.open(options)` جلسة حصرية يوفر كائنها `preview` و `analyze` و `capture` و `torch` و `zoom` و `exposure` و `focusAt` و `state` و `close`.",
     "عمر الإطار: يكون `img` في دالة `analyze` صالحًا أثناء تنفيذ الدالة فقط, ويُستعاد فور عودتها; ولاستخدامه بعد ذلك استدعِ `img.clone()` ثم نفّذ `recycle()` على النسخة بنفسك.",
@@ -104,7 +104,7 @@
     "الإطار الذي يصل إلى رد نداء `analyze` صالح فقط أثناء تنفيذ رد النداء; لاستخدامه بعد ذلك استدع `img.clone()` للحصول على نسخة, ثم `recycle()` عند الانتهاء.",
     "لا يمكن استدعاء `camera.capture` على خيط الواجهة; استخدم `camera.captureAsync` في ردود نداء الواجهة في سكربتات ui.",
     "تستخدم سكربتات Node.js الدوال نفسها عبر `require('autojs6:camera')` وتعيد Promise; ولا يمكن عرض المعاينة في Node.js و Bun.",
-    "الاستخدام الكامل ورموز الأخطاء في [وثائق AutoJs6 > Camera](https://docs.autojs6.com/#/camera)."
+    "الاستخدام الكامل ورموز الأخطاء في [وثائق AutoJs6 > Camera](https://supermonster003.github.io/AutoJs6-Documentation/#/camera)."
   ],
   "instruction_h3_requirements": "المتطلبات",
   "instruction_requirements": [

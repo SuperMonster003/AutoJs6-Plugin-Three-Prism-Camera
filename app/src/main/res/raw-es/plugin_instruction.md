@@ -47,7 +47,7 @@ events.on('exit', () => session.close());
 - Un fotograma recibido en la devolución de llamada de `analyze` solo es válido mientras esta se ejecuta; para usarlo después, llama a `img.clone()` para obtener una copia y a `recycle()` al terminar.
 - `camera.capture` no se puede llamar en el hilo de la interfaz; en las devoluciones de llamada de la interfaz de los scripts ui, usa `camera.captureAsync`.
 - Los scripts de Node.js usan los mismos métodos mediante `require('autojs6:camera')`, que devuelven Promise; Node.js y Bun no pueden mostrar la vista previa.
-- El uso completo y los códigos de error están en [Documentación de AutoJs6 > Camera](https://docs.autojs6.com/#/camera).
+- El uso completo y los códigos de error están en [Documentación de AutoJs6 > Camera](https://supermonster003.github.io/AutoJs6-Documentation/#/camera).
 
 ### Requisitos
 

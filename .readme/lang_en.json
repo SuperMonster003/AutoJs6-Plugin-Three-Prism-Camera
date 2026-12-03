@@ -46,7 +46,7 @@
     "The `camera` script module needs AutoJs6 {{ required_host_version_name }} (internal version {{ required_host_version_code }}) or later; older AutoJs6 versions lack the module, while the viewfinder of the plugin still opens from the launcher.",
     "Some vendor systems (such as ColorOS) restrict the camera for background apps further; the roadmap appendix F records the results per device."
   ],
-  "p_script_api_intro": "Scripts use these features through the global module `camera` (also available as `$camera`); see [AutoJs6 documentation > Camera](https://docs.autojs6.com/#/camera) for the full reference",
+  "p_script_api_intro": "Scripts use these features through the global module `camera` (also available as `$camera`); see [AutoJs6 documentation > Camera](https://supermonster003.github.io/AutoJs6-Documentation/#/camera) for the full reference",
   "api_points": [
     "`camera.capture(options)` opens, captures and closes in one step; `camera.open(options)` opens an exclusive session whose object offers `preview`, `analyze`, `capture`, `torch`, `zoom`, `exposure`, `focusAt`, `state` and `close`.",
     "Frame lifetime: the `img` of an `analyze` callback is valid only while the callback runs and is recycled as soon as it returns; to use it afterwards, call `img.clone()` and `recycle()` the copy yourself.",
@@ -104,7 +104,7 @@
     "A frame in the `analyze` callback is only valid while the callback runs; to use it afterwards, call `img.clone()` for a copy and call `recycle()` on it when done.",
     "`camera.capture` cannot be called on the UI thread; use `camera.captureAsync` in the interface callbacks of ui scripts.",
     "Node.js scripts use the same methods through `require('autojs6:camera')`, returning Promises; Node.js and Bun cannot show a preview.",
-    "See [AutoJs6 documentation > Camera](https://docs.autojs6.com/#/camera) for the full usage and the error codes."
+    "See [AutoJs6 documentation > Camera](https://supermonster003.github.io/AutoJs6-Documentation/#/camera) for the full usage and the error codes."
   ],
   "instruction_h3_requirements": "Requirements",
   "instruction_requirements": [

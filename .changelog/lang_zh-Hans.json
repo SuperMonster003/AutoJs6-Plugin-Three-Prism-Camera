@@ -21,7 +21,7 @@
     "v1.0.0": {
       "released_date": "2026/11/08",
       "hint": [
-        "脚本 API 见 [AutoJs6 文档 > 相机 (Camera)](https://docs.autojs6.com/#/camera)",
+        "脚本 API 见 [AutoJs6 文档 > 相机 (Camera)](https://supermonster003.github.io/AutoJs6-Documentation/#/camera)",
         "脚本使用 camera 模块需要 AutoJs6 {{ required_host_version_name }} (内部版本号 {{ required_host_version_code }}) 或更高版本; 插件的取景页与设置页不依赖 AutoJs6",
         "当前图标为候选图案, 之后可能更换"
       ],

@@ -46,7 +46,7 @@
     "스크립트에서 `camera` 모듈을 쓰려면 AutoJs6 {{ required_host_version_name }} (내부 버전 {{ required_host_version_code }}) 이상이 필요합니다. 이전 AutoJs6에는 이 모듈이 없지만 런처에서 플러그인의 뷰파인더 화면은 열 수 있습니다.",
     "일부 제조사 시스템 (예: ColorOS)은 백그라운드 앱의 카메라 사용을 추가로 제한합니다. 기기별 검증 결과는 로드맵 부록 F에 있습니다."
   ],
-  "p_script_api_intro": "스크립트는 전역 모듈 `camera` (`$camera`로도 사용 가능)로 이 기능들을 사용합니다. 전체 설명은 [AutoJs6 문서 > Camera](https://docs.autojs6.com/#/camera)를 참고하세요",
+  "p_script_api_intro": "스크립트는 전역 모듈 `camera` (`$camera`로도 사용 가능)로 이 기능들을 사용합니다. 전체 설명은 [AutoJs6 문서 > Camera](https://supermonster003.github.io/AutoJs6-Documentation/#/camera)를 참고하세요",
   "api_points": [
     "`camera.capture(options)`는 열기, 촬영, 닫기를 한 번에 수행합니다; `camera.open(options)`는 독점 세션을 열며, 세션 객체는 `preview`, `analyze`, `capture`, `torch`, `zoom`, `exposure`, `focusAt`, `state`, `close`를 제공합니다.",
     "프레임 수명: `analyze` 콜백의 `img`는 콜백이 실행되는 동안에만 유효하며 콜백이 반환되면 즉시 회수됩니다; 콜백 밖에서 사용하려면 `img.clone()`을 호출하고, 다 쓴 뒤 직접 `recycle()`하세요.",
@@ -104,7 +104,7 @@
     "`analyze` 콜백의 프레임은 콜백이 실행되는 동안에만 유효합니다. 콜백 밖에서 쓰려면 `img.clone()`으로 복사본을 만들고, 다 쓰면 `recycle()`을 호출합니다.",
     "`camera.capture`는 UI 스레드에서 호출할 수 없습니다. ui 스크립트의 화면 콜백에서는 `camera.captureAsync`를 사용합니다.",
     "Node.js 스크립트는 `require('autojs6:camera')`로 같은 메서드를 사용하며 반환값은 Promise입니다. Node.js와 Bun에서는 미리보기를 표시할 수 없습니다.",
-    "자세한 사용법과 오류 코드는 [AutoJs6 문서 > Camera](https://docs.autojs6.com/#/camera)를 참고하세요."
+    "자세한 사용법과 오류 코드는 [AutoJs6 문서 > Camera](https://supermonster003.github.io/AutoJs6-Documentation/#/camera)를 참고하세요."
   ],
   "instruction_h3_requirements": "요구 사항",
   "instruction_requirements": [

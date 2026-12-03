@@ -21,7 +21,7 @@
 
 ###### 2026/11/08
 
-* `Aviso` API de script: [Documentación de AutoJs6 > Camera](https://docs.autojs6.com/#/camera)
+* `Aviso` API de script: [Documentación de AutoJs6 > Camera](https://supermonster003.github.io/AutoJs6-Documentation/#/camera)
 * `Aviso` El módulo camera en scripts requiere AutoJs6 6.8.1 (versión interna 6641) o posterior; el visor y la página de ajustes del complemento no dependen de AutoJs6
 * `Aviso` El icono actual es un diseño candidato y aún puede cambiar
 * `Función` Esqueleto del complemento: protocolo de activación Wake y servicio de identidad del centro de complementos

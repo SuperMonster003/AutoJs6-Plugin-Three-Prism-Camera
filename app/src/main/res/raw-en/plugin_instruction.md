@@ -47,7 +47,7 @@ events.on('exit', () => session.close());
 - A frame in the `analyze` callback is only valid while the callback runs; to use it afterwards, call `img.clone()` for a copy and call `recycle()` on it when done.
 - `camera.capture` cannot be called on the UI thread; use `camera.captureAsync` in the interface callbacks of ui scripts.
 - Node.js scripts use the same methods through `require('autojs6:camera')`, returning Promises; Node.js and Bun cannot show a preview.
-- See [AutoJs6 documentation > Camera](https://docs.autojs6.com/#/camera) for the full usage and the error codes.
+- See [AutoJs6 documentation > Camera](https://supermonster003.github.io/AutoJs6-Documentation/#/camera) for the full usage and the error codes.
 
 ### Requirements
 

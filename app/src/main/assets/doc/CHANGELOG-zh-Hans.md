@@ -21,7 +21,7 @@
 
 ###### 2026/11/08
 
-* `提示` 脚本 API 见 [AutoJs6 文档 > 相机 (Camera)](https://docs.autojs6.com/#/camera)
+* `提示` 脚本 API 见 [AutoJs6 文档 > 相机 (Camera)](https://supermonster003.github.io/AutoJs6-Documentation/#/camera)
 * `提示` 脚本使用 camera 模块需要 AutoJs6 6.8.1 (内部版本号 6641) 或更高版本; 插件的取景页与设置页不依赖 AutoJs6
 * `提示` 当前图标为候选图案, 之后可能更换
 * `新增` 插件骨架: Wake 激活协议与插件中心身份服务

@@ -47,7 +47,7 @@ events.on('exit', () => session.close());
 - Une image reçue dans le rappel de `analyze` n'est valable que pendant l'exécution du rappel; pour l'utiliser ensuite, appelez `img.clone()` pour obtenir une copie, puis `recycle()` une fois terminé.
 - `camera.capture` ne peut pas être appelé sur le thread UI; dans les rappels d'interface des scripts ui, utilisez `camera.captureAsync`.
 - Les scripts Node.js utilisent les mêmes méthodes via `require('autojs6:camera')`, qui renvoient des Promise; Node.js et Bun ne peuvent pas afficher d'aperçu.
-- L'utilisation complète et les codes d'erreur sont décrits dans [Documentation AutoJs6 > Camera](https://docs.autojs6.com/#/camera).
+- L'utilisation complète et les codes d'erreur sont décrits dans [Documentation AutoJs6 > Camera](https://supermonster003.github.io/AutoJs6-Documentation/#/camera).
 
 ### Prérequis
 

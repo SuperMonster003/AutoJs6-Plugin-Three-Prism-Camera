@@ -47,7 +47,7 @@ events.on('exit', () => session.close());
 - Кадр в обратном вызове `analyze` действителен только во время его выполнения; чтобы использовать кадр позже, вызовите `img.clone()` для копии, а по окончании вызовите у копии `recycle()`.
 - `camera.capture` нельзя вызывать в потоке UI; в обратных вызовах интерфейса ui-скриптов используйте `camera.captureAsync`.
 - Скрипты Node.js используют те же методы через `require('autojs6:camera')`, они возвращают Promise; Node.js и Bun не могут показывать предпросмотр.
-- Полное описание и коды ошибок приведены в разделе [Документация AutoJs6 > Camera](https://docs.autojs6.com/#/camera).
+- Полное описание и коды ошибок приведены в разделе [Документация AutoJs6 > Camera](https://supermonster003.github.io/AutoJs6-Documentation/#/camera).
 
 ### Требования
 

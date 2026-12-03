@@ -47,7 +47,7 @@ events.on('exit', () => session.close());
 - `analyze` 콜백의 프레임은 콜백이 실행되는 동안에만 유효합니다. 콜백 밖에서 쓰려면 `img.clone()`으로 복사본을 만들고, 다 쓰면 `recycle()`을 호출합니다.
 - `camera.capture`는 UI 스레드에서 호출할 수 없습니다. ui 스크립트의 화면 콜백에서는 `camera.captureAsync`를 사용합니다.
 - Node.js 스크립트는 `require('autojs6:camera')`로 같은 메서드를 사용하며 반환값은 Promise입니다. Node.js와 Bun에서는 미리보기를 표시할 수 없습니다.
-- 자세한 사용법과 오류 코드는 [AutoJs6 문서 > Camera](https://docs.autojs6.com/#/camera)를 참고하세요.
+- 자세한 사용법과 오류 코드는 [AutoJs6 문서 > Camera](https://supermonster003.github.io/AutoJs6-Documentation/#/camera)를 참고하세요.
 
 ### 요구 사항
 

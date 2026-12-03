@@ -90,7 +90,7 @@
 
 ******
 
-تستخدم السكربتات هذه الميزات عبر الوحدة العامة `camera` (ومتاحة أيضا باسم `$camera`); المرجع الكامل في [وثائق AutoJs6 > Camera](https://docs.autojs6.com/#/camera):
+تستخدم السكربتات هذه الميزات عبر الوحدة العامة `camera` (ومتاحة أيضا باسم `$camera`); المرجع الكامل في [وثائق AutoJs6 > Camera](https://supermonster003.github.io/AutoJs6-Documentation/#/camera):
 
 ```javascript
 // Take one photo and keep the original JPEG.
@@ -202,7 +202,7 @@ _2026/11/19_
 
 _2026/11/08_
 
-- `تلميح` واجهة السكربت البرمجية: [وثائق AutoJs6 > Camera](https://docs.autojs6.com/#/camera)
+- `تلميح` واجهة السكربت البرمجية: [وثائق AutoJs6 > Camera](https://supermonster003.github.io/AutoJs6-Documentation/#/camera)
 - `تلميح` تتطلب الوحدة camera في السكربتات AutoJs6 6.8.1 (الإصدار الداخلي 6641) أو أحدث; ولا تعتمد شاشة عدسة التصوير وصفحة الإعدادات في الإضافة على AutoJs6
 - `تلميح` الأيقونة الحالية تصميم مرشح وقد تتغير لاحقا
 - `ميزة` هيكل الإضافة: بروتوكول التفعيل Wake وخدمة الهوية في مركز الإضافات

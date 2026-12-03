@@ -21,7 +21,7 @@
 
 ###### 2026/11/08
 
-* `Hint` Script API: [AutoJs6 documentation > Camera](https://docs.autojs6.com/#/camera)
+* `Hint` Script API: [AutoJs6 documentation > Camera](https://supermonster003.github.io/AutoJs6-Documentation/#/camera)
 * `Hint` The camera module in scripts needs AutoJs6 6.8.1 (internal build 6641) or later; the viewfinder and the settings page of the plugin do not depend on AutoJs6
 * `Hint` The current icon is a candidate design and may still change
 * `Feature` Plugin skeleton: Wake activation protocol and Plugin Center identity service

@@ -90,7 +90,7 @@
 
 ******
 
-Скрипты используют эти возможности через глобальный модуль `camera` (также доступен как `$camera`); полное описание: [Документация AutoJs6 > Camera](https://docs.autojs6.com/#/camera):
+Скрипты используют эти возможности через глобальный модуль `camera` (также доступен как `$camera`); полное описание: [Документация AutoJs6 > Camera](https://supermonster003.github.io/AutoJs6-Documentation/#/camera):
 
 ```javascript
 // Take one photo and keep the original JPEG.
@@ -202,7 +202,7 @@ _2026/11/19_
 
 _2026/11/08_
 
-- `Подсказка` API скриптов: [Документация AutoJs6 > Camera](https://docs.autojs6.com/#/camera)
+- `Подсказка` API скриптов: [Документация AutoJs6 > Camera](https://supermonster003.github.io/AutoJs6-Documentation/#/camera)
 - `Подсказка` Модулю camera в скриптах нужен AutoJs6 6.8.1 (внутренняя версия 6641) или новее; видоискатель и страница настроек плагина от AutoJs6 не зависят
 - `Подсказка` Текущий значок - вариант-кандидат и ещё может измениться
 - `Функция` Каркас плагина: протокол активации Wake и служба идентификации для центра плагинов

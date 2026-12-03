@@ -90,7 +90,7 @@ The plugin owns the camera and talks to AutoJs6 over Binder: live frames travel 
 
 ******
 
-Scripts use these features through the global module `camera` (also available as `$camera`); see [AutoJs6 documentation > Camera](https://docs.autojs6.com/#/camera) for the full reference:
+Scripts use these features through the global module `camera` (also available as `$camera`); see [AutoJs6 documentation > Camera](https://supermonster003.github.io/AutoJs6-Documentation/#/camera) for the full reference:
 
 ```javascript
 // Take one photo and keep the original JPEG.
@@ -202,7 +202,7 @@ _2026/11/19_
 
 _2026/11/08_
 
-- `Hint` Script API: [AutoJs6 documentation > Camera](https://docs.autojs6.com/#/camera)
+- `Hint` Script API: [AutoJs6 documentation > Camera](https://supermonster003.github.io/AutoJs6-Documentation/#/camera)
 - `Hint` The camera module in scripts needs AutoJs6 6.8.1 (internal build 6641) or later; the viewfinder and the settings page of the plugin do not depend on AutoJs6
 - `Hint` The current icon is a candidate design and may still change
 - `Feature` Plugin skeleton: Wake activation protocol and Plugin Center identity service

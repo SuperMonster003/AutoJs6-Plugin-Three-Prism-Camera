@@ -47,7 +47,7 @@ events.on('exit', () => session.close());
 - `analyze` 回呼中的影格只在回呼執行期間有效; 要在回呼之外使用, 先呼叫 `img.clone()` 取得副本, 用完後呼叫 `recycle()`.
 - `camera.capture` 不能在 UI 執行緒上呼叫, ui 指令碼的介面回呼中請改用 `camera.captureAsync`.
 - Node.js 指令碼透過 `require('autojs6:camera')` 使用同一組方法, 傳回值為 Promise; Node.js 與 Bun 中不能顯示預覽.
-- 完整用法與錯誤碼見 [AutoJs6 文件 > 相機 (Camera)](https://docs.autojs6.com/#/camera).
+- 完整用法與錯誤碼見 [AutoJs6 文件 > 相機 (Camera)](https://supermonster003.github.io/AutoJs6-Documentation/#/camera).
 
 ### 執行需求
 

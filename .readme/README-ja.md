@@ -90,7 +90,7 @@
 
 ******
 
-スクリプトはグローバルモジュール `camera` (`$camera` とも書けます) からこれらの機能を使います. 詳しくは [AutoJs6 ドキュメント > Camera](https://docs.autojs6.com/#/camera) を参照してください:
+スクリプトはグローバルモジュール `camera` (`$camera` とも書けます) からこれらの機能を使います. 詳しくは [AutoJs6 ドキュメント > Camera](https://supermonster003.github.io/AutoJs6-Documentation/#/camera) を参照してください:
 
 ```javascript
 // Take one photo and keep the original JPEG.
@@ -202,7 +202,7 @@ _2026/11/19_
 
 _2026/11/08_
 
-- `ヒント` スクリプト API: [AutoJs6 ドキュメント > Camera](https://docs.autojs6.com/#/camera)
+- `ヒント` スクリプト API: [AutoJs6 ドキュメント > Camera](https://supermonster003.github.io/AutoJs6-Documentation/#/camera)
 - `ヒント` スクリプトで camera モジュールを使うには AutoJs6 6.8.1 (内部バージョン 6641) 以降が必要です. プラグインのファインダー画面と設定画面は AutoJs6 に依存しません
 - `ヒント` 現在のアイコンは候補のデザインで, 今後変わる可能性があります
 - `機能` プラグインの骨組み: Wake 有効化プロトコルとプラグインセンターの識別サービス

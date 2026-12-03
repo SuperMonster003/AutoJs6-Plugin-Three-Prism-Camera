@@ -46,7 +46,7 @@
     "脚本使用 `camera` 模块需要 AutoJs6 {{ required_host_version_name }} (内部版本号 {{ required_host_version_code }}) 或更高版本; 更早的 AutoJs6 没有该模块, 但仍可以从启动器打开插件的取景页.",
     "部分厂商系统 (例如 ColorOS) 会额外限制后台应用使用相机; 各设备的验证结果见开发路线图附录 F."
   ],
-  "p_script_api_intro": "脚本通过全局模块 `camera` (也可写作 `$camera`) 使用这些能力, 完整说明见 [AutoJs6 文档 > 相机 (Camera)](https://docs.autojs6.com/#/camera)",
+  "p_script_api_intro": "脚本通过全局模块 `camera` (也可写作 `$camera`) 使用这些能力, 完整说明见 [AutoJs6 文档 > 相机 (Camera)](https://supermonster003.github.io/AutoJs6-Documentation/#/camera)",
   "api_points": [
     "`camera.capture(options)` 一步完成打开, 拍照与关闭; `camera.open(options)` 打开独占会话, 会话对象提供 `preview`, `analyze`, `capture`, `torch`, `zoom`, `exposure`, `focusAt`, `state` 与 `close`.",
     "帧的生命周期: `analyze` 回调里的 `img` 只在回调执行期间有效, 回调返回后立即回收; 要在回调之外使用, 请调用 `img.clone()`, 并在用完后自行 `recycle()`.",
@@ -104,7 +104,7 @@
     "`analyze` 回调中的帧只在回调执行期间有效; 要在回调之外使用, 先调用 `img.clone()` 得到副本, 用完后调用 `recycle()`.",
     "`camera.capture` 不能在 UI 线程上调用, ui 脚本的界面回调中请改用 `camera.captureAsync`.",
     "Node.js 脚本通过 `require('autojs6:camera')` 使用同一组方法, 返回值为 Promise; Node.js 与 Bun 中不能显示预览.",
-    "完整用法与错误码见 [AutoJs6 文档 > 相机 (Camera)](https://docs.autojs6.com/#/camera)."
+    "完整用法与错误码见 [AutoJs6 文档 > 相机 (Camera)](https://supermonster003.github.io/AutoJs6-Documentation/#/camera)."
   ],
   "instruction_h3_requirements": "运行要求",
   "instruction_requirements": [

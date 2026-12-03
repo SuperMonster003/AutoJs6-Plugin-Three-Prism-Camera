@@ -46,7 +46,7 @@
     "スクリプトで `camera` モジュールを使うには AutoJs6 {{ required_host_version_name }} (内部バージョン {{ required_host_version_code }}) 以降が必要です. それより前の AutoJs6 にはこのモジュールがありませんが, ランチャーからプラグインのファインダー画面は開けます.",
     "一部のメーカーのシステム (例: ColorOS) はバックグラウンドアプリのカメラ使用をさらに制限します. 端末ごとの検証結果はロードマップの付録 F にあります."
   ],
-  "p_script_api_intro": "スクリプトはグローバルモジュール `camera` (`$camera` とも書けます) からこれらの機能を使います. 詳しくは [AutoJs6 ドキュメント > Camera](https://docs.autojs6.com/#/camera) を参照してください",
+  "p_script_api_intro": "スクリプトはグローバルモジュール `camera` (`$camera` とも書けます) からこれらの機能を使います. 詳しくは [AutoJs6 ドキュメント > Camera](https://supermonster003.github.io/AutoJs6-Documentation/#/camera) を参照してください",
   "api_points": [
     "`camera.capture(options)` は開く, 撮影, 閉じるを一度に行います; `camera.open(options)` は排他的なセッションを開き, セッションオブジェクトは `preview`, `analyze`, `capture`, `torch`, `zoom`, `exposure`, `focusAt`, `state`, `close` を提供します.",
     "フレームの寿命: `analyze` コールバックの `img` はコールバックの実行中だけ有効で, 戻るとすぐに回収されます; コールバックの外で使うには `img.clone()` を呼び, 使い終わったら自分で `recycle()` してください.",
@@ -104,7 +104,7 @@
     "`analyze` のコールバックで受け取るフレームはコールバックの実行中だけ有効です. コールバックの外で使うときは `img.clone()` で複製し, 使い終わったら `recycle()` を呼び出します.",
     "`camera.capture` は UI スレッドでは呼び出せません. ui スクリプトの画面のコールバックでは `camera.captureAsync` を使います.",
     "Node.js スクリプトでは `require('autojs6:camera')` から同じメソッドを使え, 戻り値は Promise です. Node.js と Bun ではプレビューを表示できません.",
-    "詳しい使い方とエラーコードは [AutoJs6 ドキュメント > Camera](https://docs.autojs6.com/#/camera) を参照してください."
+    "詳しい使い方とエラーコードは [AutoJs6 ドキュメント > Camera](https://supermonster003.github.io/AutoJs6-Documentation/#/camera) を参照してください."
   ],
   "instruction_h3_requirements": "動作要件",
   "instruction_requirements": [

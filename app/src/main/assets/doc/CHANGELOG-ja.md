@@ -21,7 +21,7 @@
 
 ###### 2026/11/08
 
-* `ヒント` スクリプト API: [AutoJs6 ドキュメント > Camera](https://docs.autojs6.com/#/camera)
+* `ヒント` スクリプト API: [AutoJs6 ドキュメント > Camera](https://supermonster003.github.io/AutoJs6-Documentation/#/camera)
 * `ヒント` スクリプトで camera モジュールを使うには AutoJs6 6.8.1 (内部バージョン 6641) 以降が必要です. プラグインのファインダー画面と設定画面は AutoJs6 に依存しません
 * `ヒント` 現在のアイコンは候補のデザインで, 今後変わる可能性があります
 * `機能` プラグインの骨組み: Wake 有効化プロトコルとプラグインセンターの識別サービス

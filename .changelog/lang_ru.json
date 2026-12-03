@@ -21,7 +21,7 @@
     "v1.0.0": {
       "released_date": "2026/11/08",
       "hint": [
-        "API скриптов: [Документация AutoJs6 > Camera](https://docs.autojs6.com/#/camera)",
+        "API скриптов: [Документация AutoJs6 > Camera](https://supermonster003.github.io/AutoJs6-Documentation/#/camera)",
         "Модулю camera в скриптах нужен AutoJs6 {{ required_host_version_name }} (внутренняя версия {{ required_host_version_code }}) или новее; видоискатель и страница настроек плагина от AutoJs6 не зависят",
         "Текущий значок - вариант-кандидат и ещё может измениться"
       ],

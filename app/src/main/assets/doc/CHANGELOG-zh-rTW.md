@@ -21,7 +21,7 @@
 
 ###### 2026/11/08
 
-* `提示` 指令碼 API 見 [AutoJs6 文件 > 相機 (Camera)](https://docs.autojs6.com/#/camera)
+* `提示` 指令碼 API 見 [AutoJs6 文件 > 相機 (Camera)](https://supermonster003.github.io/AutoJs6-Documentation/#/camera)
 * `提示` 指令碼使用 camera 模組需要 AutoJs6 6.8.1 (內部版本號 6641) 或更高版本; 外掛的取景頁與設定頁不依賴 AutoJs6
 * `提示` 目前圖示為候選圖案, 之後可能更換
 * `新增` 外掛骨架: Wake 啟用協定與外掛中心身分服務

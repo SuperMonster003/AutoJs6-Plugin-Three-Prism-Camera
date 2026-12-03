@@ -21,7 +21,7 @@
 
 ###### 2026/11/08
 
-* `Note` API de script: [Documentation AutoJs6 > Camera](https://docs.autojs6.com/#/camera)
+* `Note` API de script: [Documentation AutoJs6 > Camera](https://supermonster003.github.io/AutoJs6-Documentation/#/camera)
 * `Note` Le module camera dans les scripts nécessite AutoJs6 6.8.1 (version interne 6641) ou ultérieure; le viseur et la page des paramètres du plugin ne dépendent pas d'AutoJs6
 * `Note` L'icône actuelle est une proposition et peut encore changer
 * `Fonctionnalité` Squelette du plugin: protocole d'activation Wake et service d'identité du centre des plugins

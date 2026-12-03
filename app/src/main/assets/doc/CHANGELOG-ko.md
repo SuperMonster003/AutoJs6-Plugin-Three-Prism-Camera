@@ -21,7 +21,7 @@
 
 ###### 2026/11/08
 
-* `힌트` 스크립트 API: [AutoJs6 문서 > Camera](https://docs.autojs6.com/#/camera)
+* `힌트` 스크립트 API: [AutoJs6 문서 > Camera](https://supermonster003.github.io/AutoJs6-Documentation/#/camera)
 * `힌트` 스크립트에서 camera 모듈을 쓰려면 AutoJs6 6.8.1 (내부 버전 6641) 이상이 필요합니다. 플러그인의 뷰파인더 화면과 설정 화면은 AutoJs6에 의존하지 않습니다
 * `힌트` 현재 아이콘은 후보 디자인이며 이후 바뀔 수 있습니다
 * `기능` 플러그인 골격: Wake 활성화 프로토콜과 플러그인 센터 식별 서비스

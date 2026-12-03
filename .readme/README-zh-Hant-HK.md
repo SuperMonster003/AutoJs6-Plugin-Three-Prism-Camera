@@ -90,7 +90,7 @@
 
 ******
 
-腳本透過全域模組 `camera` (也可寫作 `$camera`) 使用這些功能, 完整說明見 [AutoJs6 文件 > 相機 (Camera)](https://docs.autojs6.com/#/camera):
+腳本透過全域模組 `camera` (也可寫作 `$camera`) 使用這些功能, 完整說明見 [AutoJs6 文件 > 相機 (Camera)](https://supermonster003.github.io/AutoJs6-Documentation/#/camera):
 
 ```javascript
 // Take one photo and keep the original JPEG.
@@ -202,7 +202,7 @@ _2026/11/19_
 
 _2026/11/08_
 
-- `提示` 腳本 API 見 [AutoJs6 文件 > 相機 (Camera)](https://docs.autojs6.com/#/camera)
+- `提示` 腳本 API 見 [AutoJs6 文件 > 相機 (Camera)](https://supermonster003.github.io/AutoJs6-Documentation/#/camera)
 - `提示` 腳本使用 camera 模組需要 AutoJs6 6.8.1 (內部版本號 6641) 或更高版本; 插件的取景頁與設定頁不依賴 AutoJs6
 - `提示` 目前圖標為候選圖案, 之後可能更換
 - `新增` 插件骨架: Wake 啟動協議與插件中心身份服務

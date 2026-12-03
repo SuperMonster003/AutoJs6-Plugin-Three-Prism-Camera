@@ -90,7 +90,7 @@ El complemento controla la cámara y se comunica con AutoJs6 por Binder: los fot
 
 ******
 
-Los scripts usan estas funciones mediante el módulo global `camera` (también disponible como `$camera`); la referencia completa está en [Documentación de AutoJs6 > Camera](https://docs.autojs6.com/#/camera):
+Los scripts usan estas funciones mediante el módulo global `camera` (también disponible como `$camera`); la referencia completa está en [Documentación de AutoJs6 > Camera](https://supermonster003.github.io/AutoJs6-Documentation/#/camera):
 
 ```javascript
 // Take one photo and keep the original JPEG.
@@ -202,7 +202,7 @@ _2026/11/19_
 
 _2026/11/08_
 
-- `Aviso` API de script: [Documentación de AutoJs6 > Camera](https://docs.autojs6.com/#/camera)
+- `Aviso` API de script: [Documentación de AutoJs6 > Camera](https://supermonster003.github.io/AutoJs6-Documentation/#/camera)
 - `Aviso` El módulo camera en scripts requiere AutoJs6 6.8.1 (versión interna 6641) o posterior; el visor y la página de ajustes del complemento no dependen de AutoJs6
 - `Aviso` El icono actual es un diseño candidato y aún puede cambiar
 - `Función` Esqueleto del complemento: protocolo de activación Wake y servicio de identidad del centro de complementos

@@ -46,7 +46,7 @@
     "El módulo de script `camera` requiere AutoJs6 {{ required_host_version_name }} (versión interna {{ required_host_version_code }}) o posterior; las versiones anteriores no tienen el módulo, pero el visor del plugin se sigue abriendo desde el lanzador.",
     "Algunos sistemas de fabricantes (por ejemplo ColorOS) restringen más la cámara para las apps en segundo plano; el apéndice F de la hoja de ruta registra los resultados por dispositivo."
   ],
-  "p_script_api_intro": "Los scripts usan estas funciones mediante el módulo global `camera` (también disponible como `$camera`); la referencia completa está en [Documentación de AutoJs6 > Camera](https://docs.autojs6.com/#/camera)",
+  "p_script_api_intro": "Los scripts usan estas funciones mediante el módulo global `camera` (también disponible como `$camera`); la referencia completa está en [Documentación de AutoJs6 > Camera](https://supermonster003.github.io/AutoJs6-Documentation/#/camera)",
   "api_points": [
     "`camera.capture(options)` abre, captura y cierra en un solo paso; `camera.open(options)` abre una sesión exclusiva cuyo objeto ofrece `preview`, `analyze`, `capture`, `torch`, `zoom`, `exposure`, `focusAt`, `state` y `close`.",
     "Vida de los fotogramas: el `img` de un callback de `analyze` solo es válido mientras se ejecuta el callback y se recicla en cuanto este regresa; para usarlo después, llame a `img.clone()` y haga `recycle()` de la copia usted mismo.",
@@ -104,7 +104,7 @@
     "Un fotograma recibido en la devolución de llamada de `analyze` solo es válido mientras esta se ejecuta; para usarlo después, llama a `img.clone()` para obtener una copia y a `recycle()` al terminar.",
     "`camera.capture` no se puede llamar en el hilo de la interfaz; en las devoluciones de llamada de la interfaz de los scripts ui, usa `camera.captureAsync`.",
     "Los scripts de Node.js usan los mismos métodos mediante `require('autojs6:camera')`, que devuelven Promise; Node.js y Bun no pueden mostrar la vista previa.",
-    "El uso completo y los códigos de error están en [Documentación de AutoJs6 > Camera](https://docs.autojs6.com/#/camera)."
+    "El uso completo y los códigos de error están en [Documentación de AutoJs6 > Camera](https://supermonster003.github.io/AutoJs6-Documentation/#/camera)."
   ],
   "instruction_h3_requirements": "Requisitos",
   "instruction_requirements": [

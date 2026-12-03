@@ -47,7 +47,7 @@ events.on('exit', () => session.close());
 - `analyze` のコールバックで受け取るフレームはコールバックの実行中だけ有効です. コールバックの外で使うときは `img.clone()` で複製し, 使い終わったら `recycle()` を呼び出します.
 - `camera.capture` は UI スレッドでは呼び出せません. ui スクリプトの画面のコールバックでは `camera.captureAsync` を使います.
 - Node.js スクリプトでは `require('autojs6:camera')` から同じメソッドを使え, 戻り値は Promise です. Node.js と Bun ではプレビューを表示できません.
-- 詳しい使い方とエラーコードは [AutoJs6 ドキュメント > Camera](https://docs.autojs6.com/#/camera) を参照してください.
+- 詳しい使い方とエラーコードは [AutoJs6 ドキュメント > Camera](https://supermonster003.github.io/AutoJs6-Documentation/#/camera) を参照してください.
 
 ### 動作要件
 
