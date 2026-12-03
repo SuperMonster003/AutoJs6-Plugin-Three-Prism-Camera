@@ -22,7 +22,7 @@
   "h3_license": "授權",
   "h3_links": "相關連結",
   "text_link_autojs6": "AutoJs6 專案",
-  "p_roadmap": "功能規劃, 設計決策與完成情況以可勾選清單維護在 ROADMAP.md 中. 未勾選的項目表示規劃意向, 不代表目前版本的能力.",
+  "p_roadmap": "功能規劃, 設計決策與完成情況以可勾選清單記錄在 ROADMAP.md 中. 未勾選的項目沒有實作.",
   "p_introduction_what": "3-Prism Camera 是 AutoJs6 的相機外掛, 基於 Jetpack CameraX 為指令碼提供拍照, 連續影格分析與取景預覽. 連續影格以 AutoJs6 的 `ImageWrapper` 交給指令碼, 指令碼可以直接把它交給 `ocr`, `barcode` 或 `yolo` 等現有模組, 實現即時掃碼, 文字辨識與物件偵測.",
   "p_introduction_how": "外掛持有相機並透過 Binder 與 AutoJs6 通訊: 連續影格經共用記憶體環狀緩衝傳給 AutoJs6 (Android 7.0 - 8.0 改用暫存檔), 相片以 JPEG 交給 AutoJs6 解碼或原樣儲存, 預覽直接算繪到指令碼介面中的 `SurfaceView`, 像素不經過 Binder. 工作階段開啟期間外掛執行相機前景服務, 指令碼在背景或螢幕關閉時也能繼續擷取影格.",
   "p_status_note": "1.0.0 是首個正式版本. 指令碼使用的 `camera` 模組需要 AutoJs6 {{ required_host_version_name }} (內部版本號 {{ required_host_version_code }}) 或更高版本; 外掛的取景頁與設定頁不依賴 AutoJs6.",

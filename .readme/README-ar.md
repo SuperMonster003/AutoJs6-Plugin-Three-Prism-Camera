@@ -175,7 +175,7 @@ native libraries: libimage_processing_util_jni.so, libsurface_util_jni.so (Camer
 
 ******
 
-تتابع الخطط وقرارات التصميم والتقدم في شكل قائمة تحقق في ROADMAP.md. العناصر غير المحددة خطط وليست ميزات في الإصدار الحالي.
+الخطط وقرارات التصميم والتقدم مدونة في شكل قائمة تحقق في ROADMAP.md. العناصر غير المحددة لم تُنفذ.
 
 - [عرض ROADMAP.md](https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Prism-Camera/blob/master/ROADMAP.md)
 

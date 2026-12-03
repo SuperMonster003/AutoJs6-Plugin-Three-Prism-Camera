@@ -175,7 +175,7 @@ native libraries: libimage_processing_util_jni.so, libsurface_util_jni.so (Camer
 
 ******
 
-計画, 設計上の決定, 進捗は ROADMAP.md のチェックリストで管理しています. 未チェックの項目は計画であり, 現在のバージョンの機能ではありません.
+計画, 設計上の決定, 進捗は ROADMAP.md のチェックリストに記録しています. 未チェックの項目は実装されていません.
 
 - [ROADMAP.md を見る](https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Prism-Camera/blob/master/ROADMAP.md)
 

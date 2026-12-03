@@ -22,7 +22,7 @@
   "h3_license": "License",
   "h3_links": "Related links",
   "text_link_autojs6": "AutoJs6 project",
-  "p_roadmap": "Plans, design decisions and progress are tracked as a checklist in ROADMAP.md. Unchecked items are plans, not features of the current version.",
+  "p_roadmap": "Plans, design decisions and progress are recorded as a checklist in ROADMAP.md. Unchecked items were not implemented.",
   "p_introduction_what": "3-Prism Camera is the camera plugin of AutoJs6. Built on Jetpack CameraX, it gives scripts photo capture, continuous frame analysis and viewfinder preview. Live frames reach the script as AutoJs6 `ImageWrapper` objects, so a script can hand them straight to existing modules such as `ocr`, `barcode` or `yolo` for live barcode scanning, text recognition and object detection.",
   "p_introduction_how": "The plugin owns the camera and talks to AutoJs6 over Binder: live frames travel through a shared memory ring buffer (temporary files on Android 7.0 - 8.0), photos reach AutoJs6 as JPEG to be decoded or saved unchanged, and the preview renders straight into a `SurfaceView` of the script's interface, so no pixels cross Binder. While a session is open, the plugin runs a camera foreground service, so scripts keep receiving frames in the background or with the screen off.",
   "p_status_note": "Version 1.0.0 is the first release. The `camera` script module needs AutoJs6 {{ required_host_version_name }} (internal version {{ required_host_version_code }}) or later; the viewfinder and the settings page of the plugin do not depend on AutoJs6.",
